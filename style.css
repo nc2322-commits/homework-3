@@ -1,0 +1,42 @@
+.container
+{
+    display: grid;
+    grid-template-rows: auto 400px;
+    grid-template-columns: 200px auto;
+    grid-template-areas: 
+    "header header header"
+    "sidebar main main"
+    "footer footer footer";
+}
+div
+{
+    background-color: lightgray;
+    border: 2px solid black;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.header
+{
+    grid-area: header;
+}
+.sidebar {
+    display: flex;         /* 1. Make the sidebar a flex container */
+    flex-direction: column; /* 2. Arrange items vertically in a column */
+    height: 100vh;         /* Optional: Make sidebar full height of viewport */
+    width: 200px;          /* Optional: Set a fixed width */
+    background-color: #f4f4f4;
+    padding: 10px;
+}
+
+.main-content
+{
+    grid-area: main;
+}
+.footer
+{
+    grid-area: footer;
+}
+
+
